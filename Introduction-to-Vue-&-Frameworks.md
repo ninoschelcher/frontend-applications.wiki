@@ -10,4 +10,4 @@ An important aspect from frameworks is state management, every time the applicat
 
 ## How does Vue work?
 
-Vue is one of the frameworks that exists for web development. Vue allows you to enhance the existing DOM, in comparison to other frameworks that create a virtual DOM.
+Vue is one of the frameworks that exists for web development. Vue allows you to enhance the existing DOM, in comparison to other frameworks that create a virtual DOM. Components are another important aspect for frameworks, these are reusable blocks of markup that can be used all over your application. 

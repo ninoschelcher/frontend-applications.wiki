@@ -1,0 +1,1 @@
+For Frontend Applications i've decided to work with Vue just because I didn't really have a preference for React or Vue.

@@ -1,2 +1,2 @@
 # Frontend Applications
-- [Introduction to Vue](https://github.com/ninoschelcher/frontend-applications/wiki/Introduction-to-Vue-&-Frameworks)
+- [Introduction to Vue & Frameworks](https://github.com/ninoschelcher/frontend-applications/wiki/Introduction-to-Vue-&-Frameworks)

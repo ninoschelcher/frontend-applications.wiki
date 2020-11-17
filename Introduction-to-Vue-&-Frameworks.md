@@ -20,4 +20,4 @@ Components are essentially reusable blocks of code in your project, they can be 
 The title pretty much already says what it means. A single page application allows a single web page act like a normal webpage with multiple pages. The upside of single page applications is that it does this without having to rebuild the whole page when the user goes to another page. This makes is way more efficient. This can be done with Vue Router.
 
 ### State management
-State management is something that comes back in every framework. A state is an object that contains data, with user interaction that data needs to be changed, this is where state management comes in. More about State in (Lecture from Martijn)[]
+State management is something that comes back in every framework. A state is an object that contains data, with user interaction that data needs to be changed, this is where state management comes in. More about State in [Lecture from Martijn](https://github.com/ninoschelcher/frontend-applications/wiki/Lecture-from-Martijn)

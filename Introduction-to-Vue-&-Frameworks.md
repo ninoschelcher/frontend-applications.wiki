@@ -19,6 +19,7 @@ Every framework offers a lot of features, so does vue. I've listed the most impo
 Components are essentially reusable blocks of code in your project, they can be re-used an infinite amount of times. If you have a lot of the same features in your application you can turn them into a component that you can import in your files so you don't need to write the same code multiple times. For example you can create a component for headers, your navigation or feature blocks on your website and re-use them in different pages.
 
 ### Single Page Applications
+The title pretty much already says what it means. A single page application allows a single web page act like a normal webpage with multiple pages. The upside of single page applications is that it does this without having to rebuild the whole page when the user goes to another page. This makes is way more efficient. This can be done with Vue Router.
 
 ### State management
-
+State management is something that comes back in every framework. A state is an object that contains data, with user interaction that data needs to be changed, this is where state management comes in. More about State in (Lecture from Martijn)[]

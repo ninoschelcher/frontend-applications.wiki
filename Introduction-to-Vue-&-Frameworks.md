@@ -4,9 +4,7 @@ For Frontend Applications i've decided to work with Vue just because I didn't re
 
 Before frameworks existed, developers would make **libraries** for problems they faced in programming. These libraries could be shared with other people and help grow the web. Since then the web has grown a lot, a lot of complex websites are now being build for people to use. These modern complex interactive websites are called **web applications**. 
 
-Now this is where frameworks come into play, these complex web applications are (mostly) being build with frameworks. A framework offers you opinions how software is gonna get built. Predictability in an application is very important because it allows software to scale to enormous sizes and still be maintainable by developers.
-
-An important aspect from frameworks is state management, every time the applications state changes, the UI needs to be updated to match that state.
+Now this is where frameworks come into play, these complex web applications are (mostly) being build with frameworks. A framework offers you opinions how software is gonna get built. Predictability in an application is very important because it allows software to scale to enormous sizes and still be maintainable by developers. Frameworks summarized basically means **'A tool to create an application with a reactive UI'**
 
 # How does Vue work?
 

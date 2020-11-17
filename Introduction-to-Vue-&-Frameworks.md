@@ -1,6 +1,6 @@
 For Frontend Applications i've decided to work with Vue just because I didn't really have a preference for React or Vue. I worked a tiny bit with Vue during my internship but that's not really in my head anymore.
 
-## What is a framework?
+# What is a framework?
 
 Before frameworks existed, developers would make **libraries** for problems they faced in programming. These libraries could be shared with other people and help grow the web. Since then the web has grown a lot, a lot of complex websites are now being build for people to use. These modern complex interactive websites are called **web applications**. 
 
@@ -8,10 +8,17 @@ Now this is where frameworks come into play, these complex web applications are 
 
 An important aspect from frameworks is state management, every time the applications state changes, the UI needs to be updated to match that state.
 
-## How does Vue work?
+# How does Vue work?
 
-Vue is one of the frameworks that exists for web development. Vue allows you to enhance the existing DOM, in comparison to other frameworks that create a virtual DOM. 
+Vue is one of the frameworks that exists for web development. It's seen as the progressive javascript framework. Vue is really lightweight, simple and straightforward. It gives the user a lot of freedom because you can provide your own app structure. 
 
-Components are another important aspect for frameworks, these are reusable blocks of markup that can be used all over your application. 
+## Vue Features
+Every framework offers a lot of features, so does vue. I've listed the most important features below.
 
-### Vue Features
+### Components
+Components are essentially reusable blocks of code in your project, they can be re-used an infinite amount of times. If you have a lot of the same features in your application you can turn them into a component that you can import in your files so you don't need to write the same code multiple times. For example you can create a component for headers, your navigation or feature blocks on your website and re-use them in different pages.
+
+### Single Page Applications
+
+### State management
+

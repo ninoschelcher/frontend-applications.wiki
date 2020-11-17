@@ -11,7 +11,7 @@ Now this is where frameworks come into play, these complex web applications are 
 Vue is one of the frameworks that exists for web development. It's seen as the progressive javascript framework. Vue is really lightweight, simple and straightforward. It gives the user a lot of freedom because you can provide your own app structure. 
 
 ## Vue Features
-Every framework offers a lot of features, so does vue. I've listed the most important features below.
+Every framework offers a lot of features, so does vue. I've listed a few features/principles below.
 
 ### Components
 Components are essentially reusable blocks of code in your project, they can be re-used an infinite amount of times. If you have a lot of the same features in your application you can turn them into a component that you can import in your files so you don't need to write the same code multiple times. For example you can create a component for headers, your navigation or feature blocks on your website and re-use them in different pages.

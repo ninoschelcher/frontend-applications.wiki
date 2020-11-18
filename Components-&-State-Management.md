@@ -8,8 +8,10 @@ A component is made out of 3 parts which I already know from HTML usage:
 - **Style**: A style tag is also used to declare any form of styling for your template, this can be done scoped so it only works on this component or globally.
 
 
-**Subject.vue**
 What I've done within my template tag is make a `<p>` tag with a for loop thats gonna loop over an array of objects I've made in my script tag. Within the `<p>` tag I used `{{subject.text}}` to render the items from the array.
+
+**Subject.vue**
+
 ```vue
 <template>
  <p v-for="subject in subjects" :key="subject">{{subject.text}}</p>
@@ -43,8 +45,10 @@ The less exciting thing is the style tag where I said the p tags need to be whit
 ### How to get the Component on your page?
 Now that the component exists in it's own file it would be nice to actually import it and use it on our page, this is done in the main file which probably is `App.vue` 
 
-**App.vue**
+
 The first step is the import the component into the file. That's done with a simple import from the file in the components directory. After that the same proces needs to be repeated which is also in the component file and that is the export default. Now this time we have to tell Vue that we want to take the component with us when mounting the vue application with `components: { Subjects }`.
+
+**App.vue**
 
 ```vue
 <script>

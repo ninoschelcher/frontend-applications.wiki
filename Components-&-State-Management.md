@@ -1,5 +1,5 @@
 # Components 
-A component is a reusable block of code in your project. You can make a component for your header on your page or other stuff like that. There are a few different ways to make components, I've chosen to stick with the Single File Component (SFC) style so the components are all nice and split up and not stacked up in the same file.
+A component is a reusable block of code in your project. You can make a component for your header on your page or other stuff like that. There are a few different ways to make components, I've chosen to stick with the Single File Component (SFC) style so the components are all nice and split up and not stacked up in the same file. All the components are also in a separate directory called `components` so all the components are together in one directory.
 
 ### What does a Component look like?
 A component is made out of 3 parts which I already know from HTML usage:
@@ -7,6 +7,8 @@ A component is made out of 3 parts which I already know from HTML usage:
 - **Script**: A script tag in Vue is like any other script tag, you can write Javascript within them. They always start with `export default {`
 - **Style**: A style tag is also used to declare any form of styling for your template, this can be done scoped so it only works on this component or globally.
 
+
+**Subject.vue**
 What I've done within my template tag is make a `<p>` tag with a for loop thats gonna loop over an array of objects I've made in my script tag. Within the `<p>` tag I used `{{subject.text}}` to render the items from the array.
 ```vue
 <template>
@@ -39,5 +41,33 @@ The less exciting thing is the style tag where I said the p tags need to be whit
 ```
 
 ### How to get the Component on your page?
+Now that the component exists in it's own file it would be nice to actually import it and use it on our page, this is done in the main file which probably is `App.vue` 
+
+**App.vue**
+The first step is the import the component into the file. That's done with a simple import from the file in the components directory. After that the same proces needs to be repeated which is also in the component file and that is the export default. Now this time we have to tell Vue that we want to take the component with us when mounting the vue application with `components: { Subjects }`.
+
+```vue
+<script>
+import Subjects from './components/Subjects'
+
+export default {
+  name: "App",
+  components: {
+    Subjects
+  }
+};
+</script>
+```
+
+The component is imported into the file but not 'injected' in the document yet. The component needs to be placed within the template tags so it gets rendered into the DOM. That's easily done with `<Subjects />` within the template tags.
+```vue
+<template>
+  <div>
+    <Subjects />
+  </div>
+</template>
+
+```
+The final result will be 3 p tags with the data from the array of objects that I made.
 
 # State Management

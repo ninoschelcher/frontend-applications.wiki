@@ -77,3 +77,9 @@ The final result will be 3 p tags with the data from the array of objects that I
 ![](https://github.com/ninoschelcher/frontend-applications/blob/main/wiki-media/componentexample.png)
 
 # State Management
+
+### What is state?
+
+### How does state (management) work?
+
+### Why apply state management?

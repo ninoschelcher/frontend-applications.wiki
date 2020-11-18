@@ -3,9 +3,9 @@ A component is a reusable block of code in your project. You can make a componen
 
 ### What does a Component look like?
 A component is made out of 3 parts which I already know from HTML usage:
-- **Template**: Vue uses a HTML based template syntax which allows me to declaratively bind rendered dom to the underlying component instance's data. You can basically write HTML within these tags that's gonna be rendered on the page.
-- **Script**: A script tag in Vue is like any other script tag, you can write Javascript within them. They always start with `export default {`
-- **Style**: A style tag is also used to declare any form of styling for your template, this can be done scoped so it only works on this component or globally.
+- **Template (Output)**: Vue uses a HTML based template syntax which allows me to declaratively bind rendered dom to the underlying component instance's data. You can basically write HTML within these tags that's gonna be rendered on the page.
+- **Script (Functionality)**: A script tag in Vue is like any other script tag, you can write Javascript within them. They always start with `export default {`
+- **Style (Style)**: A style tag is also used to declare any form of styling for your template, this can be done scoped so it only works on this component or globally.
 
 
 What I've done within my template tag is make a `<p>` tag with a for loop thats gonna loop over an array of objects I've made in my script tag. Within the `<p>` tag I used `{{subject.text}}` to render the items from the array.

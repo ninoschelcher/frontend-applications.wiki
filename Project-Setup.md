@@ -1,1 +1,1 @@
-Project Setup
+All frameworks have different ways to setup a project. For my project I've used Vue CLI to create my project so I don't have to setup things like compilers, or a folder structure.

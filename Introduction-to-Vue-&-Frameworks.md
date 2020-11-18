@@ -6,6 +6,11 @@ Before frameworks existed, developers would make **libraries** for problems they
 
 Now this is where frameworks come into play, these complex web applications are (mostly) being build with frameworks. A framework offers you opinions how software is gonna get built. Predictability in an application is very important because it allows software to scale to enormous sizes and still be maintainable by developers. Frameworks summarized basically means **'A tool to create an application with a reactive UI'**
 
+- **A framework is opinionated** — The framework has it's own opinion on how to handle stuff like data etc.
+- **A framework has a defined structure** — The framework has a defined structure, in Vue that is a template, script and style. This comes back in almost every file.
+- **A framework abstracts Javascript** — 
+- **A framework has pre-written JS code** — The frameworks has this pre-written code so you don't have to write a lot of code yourself.
+
 # How does Vue work?
 
 Vue is one of the frameworks that exists for web development. It's seen as the progressive javascript framework. Vue is really lightweight, simple and straightforward. It gives the user a lot of freedom because you can provide your own app structure. 

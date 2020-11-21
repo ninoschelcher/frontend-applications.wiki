@@ -1,3 +1,5 @@
+# Conditional Rendering
+
 There are a lot of different concepts in Vue. 2 of them that are interesting to look at are events combined with conditional rendering. In my datastory I have a page where I compare bikes and cars on a parking spot. Through interaction I would like to conditionally show content based on the interaction from a user. The component looks like this.
 
 ```vue
@@ -22,6 +24,8 @@ export default {
     };
   },
 ```
+
+# Events
 
 So, the image only displays when `show` is on true, I've told the component to always set `show` on true. When I set this to false it will take the `v-else` and show the other image.
 

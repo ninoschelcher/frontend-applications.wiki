@@ -15,7 +15,7 @@ The first part of the component is a div with 2 different images. Within that di
 
 Now the logic is on these images, the first one that I always want to show first has the `v-if="show"` tag which means it will display when the variable show is on true. When it's not true it will show the next images.
 
-```vue
+```javascript
 export default {
   name: "ParkingSpot",
   data() {

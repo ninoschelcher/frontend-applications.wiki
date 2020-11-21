@@ -1,0 +1,1 @@
+There are a lot of different concepts in Vue.

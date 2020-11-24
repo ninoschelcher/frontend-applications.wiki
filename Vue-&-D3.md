@@ -26,6 +26,8 @@ data() {
 ```
 We'll start with the logic within the script tag. In the data option we declare a empty array called `chartdata` and `isDataLoaded` which is on false. When the component is mounted the function `getData()` is gonna run. The async function then waits for the data to come in and puts it in the variable `chartData` and puts the variable `isDataLoaded` on true. This was a bit of a work around for me because my function that transforms all the data is async. If it wasn't async I could've just put `chartData: fetchData()` into my data option and it would've worked. 
 
+**Map.vue**
+
 ```vue
 <template>
   <section>

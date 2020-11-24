@@ -59,3 +59,94 @@ data() {
     let data = this.chartData; //The data that has been send from the other component can now be used as data
 ```
 In the component that we send our data as props to is now available to use in this component. And with that data we can just let D3 do it's work and make a chart for us.
+
+```javascript
+  const width = 1200;
+    const height = 700;
+
+    const projection = d3
+      .geoMercator()
+      .scale(150000)
+      .center([4.88, 52.35])
+      .translate([width / 2, height / 2]);
+
+    const pathGenerator = d3.geoPath().projection(projection);
+
+    const map = d3
+      .select("#map")
+      .append("svg")
+      .attr("width", width)
+      .attr("height", height)
+      .attr("preserveAspectRatio", "xMinYMin meet")
+      .attr("viewBox", `0 0 ${width} ${height}`)
+      .call(
+        d3.zoom().on("zoom", function () {
+          map.attr("transform", d3.event.transform);
+        })
+      );
+
+    const mapG = map.append("g");
+    const dotG = map.append("g");
+
+    this.toolTip = d3
+      .select("#map")
+      .append("div")
+      .attr("class", "tooltip")
+      .style("opacity", 0);
+
+    d3.json(geojson).then((data) => {
+      const district = mapG.selectAll("path").data(data.features);
+      district
+        .enter()
+        .append("path")
+        .attr("d", (d) => pathGenerator(d))
+        .attr("transform", `translate(0, 20)`)
+        .attr("stroke", "#000000")
+        .attr("fill", "none");
+    });
+
+    const dots = dotG
+      .selectAll("circle")
+      .data(data)
+      .enter()
+      .append("circle")
+      .attr("transform", `translate(0, 20)`)
+      .attr(
+        "cx",
+        (d) => projection([d.coordinates.longitude, d.coordinates.latitude])[0]
+      )
+      .attr(
+        "cy",
+        (d) => projection([d.coordinates.longitude, d.coordinates.latitude])[1]
+      )
+      .attr("r", "0");
+
+    dots
+      .transition()
+      .duration(1500)
+      .attr("r", "10")
+      .attr("opacity", "1")
+      .attr("stroke", "white")
+      .attr("fill", "black")
+      .attr("fill-opacity", "0.4")
+      .attr("cursor", "pointer");
+
+    dots.on("click", (d, data) => {
+      console.log("test");
+      this.toolTip
+        .transition()
+        .duration(500)
+        .style("opacity", 0.9)
+        .style("visibility", "visible");
+      this.toolTip
+        .html(
+          "<strong>Name:</strong> " +
+            data.name +
+            "<br>" +
+            "<strong>Capacity: </strong>" +
+            data.capacity
+        )
+        .style("left", d.offsetX + "px")
+        .style("top", d.offsetY + "px");
+    });
+```

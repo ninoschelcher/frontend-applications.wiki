@@ -58,4 +58,4 @@ data() {
   mounted() {
     let data = this.chartData; //The data that has been send from the other component can now be used as data
 ```
-In the component that we send our data as props to is now available to use in this component.
+In the component that we send our data as props to is now available to use in this component. And with that data we can just let D3 do it's work and make a chart for us.

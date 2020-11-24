@@ -45,3 +45,17 @@ The HTML from the component looks like this. As you can see we call the componen
 
 ## Building the map
 We now told the parent component to 'create' the component for the map with the data that it got from another function. 
+
+**MapChart.vue**
+
+```javascript
+props: ["chartData"],
+data() {
+    return {
+      isActive: true,
+    };
+  },
+  mounted() {
+    let data = this.chartData; //The data that has been send from the other component can now be used as data
+```
+In the component that we send our data as props to is now available to use in this component.

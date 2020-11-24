@@ -3,3 +3,4 @@
 - [Project Setup](https://github.com/ninoschelcher/frontend-applications/wiki/Project-Setup)
 - [Components & State Management](https://github.com/ninoschelcher/frontend-applications/wiki/Components-&-State-Management)
 - [Events & Conditional Rendering](https://github.com/ninoschelcher/frontend-applications/wiki/Events-&-Conditional-Rendering)
+- [Vue & D3](https://github.com/ninoschelcher/frontend-applications/wiki/Vue-&-D3)

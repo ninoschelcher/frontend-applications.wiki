@@ -4,3 +4,4 @@
 - [Components & State Management](https://github.com/ninoschelcher/frontend-applications/wiki/Components-&-State-Management)
 - [Events & Conditional Rendering](https://github.com/ninoschelcher/frontend-applications/wiki/Events-&-Conditional-Rendering)
 - [Vue & D3](https://github.com/ninoschelcher/frontend-applications/wiki/Vue-&-D3)
+- [Reflection & Improvement](https://github.com/ninoschelcher/frontend-applications/wiki/Reflection-&-Improvement)

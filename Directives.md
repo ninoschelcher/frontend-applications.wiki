@@ -18,7 +18,7 @@ data: {
 ```
 
 ## v-on:click & v-if
-v-on allows the user to attach event listeners to an element. `v-on:click` can be used to do that. We can trigger functions with it or run functions.
+v-on allows the user to attach event listeners to an element. `v-on:click` can be used to do that. We can trigger functions with it or run functions. v-if is like an if statement in `normal` javascript. It will show an element when the variable is true. v-else will trigger when that variable is false.
 
 ```vue
    <div>

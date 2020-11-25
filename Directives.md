@@ -2,7 +2,7 @@
 
 Directives are an interesting concept in Vue. These directives are 'commands' that you can attach to your DOM elements in your component. Vue directives are pre-fixed with `v-`. You generally want to use these directives if you want to control behavior on an element.
 
-### v-bind
+## v-bind
 With v-bind we can dynamically toggle classes on elements.
 ```vue
 <div>
@@ -17,7 +17,7 @@ data: {
 }
 ```
 
-### v-on:click & v-if
+## v-on:click & v-if
 v-on allows the user to attach event listeners to an element. `v-on:click` can be used to do that. We can trigger functions with it or run functions.
 
 ```vue
@@ -43,7 +43,7 @@ data() {
 ```
 To always show the first button we have to set show to true. When we set this to false the other set of images and buttons will show.
 
-### v-model
+## v-model
 v-model is good for two-way binding between a form input and app state. This is a directive I didn't really came across in my application.
 
 ```vue
@@ -62,7 +62,7 @@ data() {
   }
 ```
 
-### v-for
+## v-for
 I see v-for as a directive to just loop over items and print these on the page. You can use an array to loop over but in my case i've used 2 different variables.
 
 ```vue

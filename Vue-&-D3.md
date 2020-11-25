@@ -49,10 +49,13 @@ We now told the parent component to 'create' the component for the map with the 
 **MapChart.vue**
 
 ```javascript
-props: ["chartData"],
-data() {
+export default {
+  name: "MapChart",
+  props: ["chartData"],
+  data() {
     return {
-      isActive: true,
+      showNormal: true,
+      showCapacity: false,
     };
   },
   mounted() {
@@ -64,13 +67,13 @@ In the component that we send our data as props to is now available to use in th
   const width = 1200;
     const height = 700;
 
-    const projection = d3
+    this.projection = d3
       .geoMercator()
       .scale(150000)
       .center([4.88, 52.35])
       .translate([width / 2, height / 2]);
 
-    const pathGenerator = d3.geoPath().projection(projection);
+    this.pathGenerator = d3.geoPath().projection(this.projection);
 
     const map = d3
       .select("#map")
@@ -78,15 +81,18 @@ In the component that we send our data as props to is now available to use in th
       .attr("width", width)
       .attr("height", height)
       .attr("preserveAspectRatio", "xMinYMin meet")
-      .attr("viewBox", `0 0 ${width} ${height}`)
-      .call(
-        d3.zoom().on("zoom", function () {
-          map.attr("transform", d3.event.transform);
-        })
-      );
+      .attr("viewBox", `0 0 ${width} ${height}`);
 
+    const svg = d3.select("svg");
     const mapG = map.append("g");
     const dotG = map.append("g");
+    const g = d3.selectAll("g");
+
+    const zoom = d3.zoom().on("zoom", (d) => {
+      g.attr("transform", d.transform);
+    });
+
+    svg.call(zoom);
 
     this.toolTip = d3
       .select("#map")
@@ -99,7 +105,7 @@ In the component that we send our data as props to is now available to use in th
       district
         .enter()
         .append("path")
-        .attr("d", (d) => pathGenerator(d))
+        .attr("d", (d) => this.pathGenerator(d))
         .attr("transform", `translate(0, 20)`)
         .attr("stroke", "#000000")
         .attr("fill", "none");
@@ -113,11 +119,13 @@ In the component that we send our data as props to is now available to use in th
       .attr("transform", `translate(0, 20)`)
       .attr(
         "cx",
-        (d) => projection([d.coordinates.longitude, d.coordinates.latitude])[0]
+        (d) =>
+          this.projection([d.coordinates.longitude, d.coordinates.latitude])[0]
       )
       .attr(
         "cy",
-        (d) => projection([d.coordinates.longitude, d.coordinates.latitude])[1]
+        (d) =>
+          this.projection([d.coordinates.longitude, d.coordinates.latitude])[1]
       )
       .attr("r", "0");
 
@@ -132,7 +140,6 @@ In the component that we send our data as props to is now available to use in th
       .attr("cursor", "pointer");
 
     dots.on("click", (d, data) => {
-      console.log("test");
       this.toolTip
         .transition()
         .duration(500)

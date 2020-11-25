@@ -52,6 +52,8 @@ div id="two-way-binding">
   <input v-model="message" />
 </div>
 ```
+In the HTML we bind message to the p element and we set the v-model on message. When updating the form input, the p element gets updates as well in real time. 
+
 ```javascript
 data() {
     return {

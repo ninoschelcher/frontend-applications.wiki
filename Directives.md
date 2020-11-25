@@ -63,6 +63,17 @@ data() {
 ```
 
 ### v-for
+I see v-for as a directive to just loop over items and print these on the page. You can use an array to loop over but in my case i've used 2 different variables.
 
+```vue
+  <div class="imgwrapper">
+      <img
+        src="../../assets/barcar.svg"
+        v-for="carAmount in countCars"
+        :key="carAmount"
+        id="car"
+      />
+  </div>
+```
+In this case i've made a div with an img in it. In the v-for we say `"carAmount in countCars"`. `carAmount` is in this case all the capacity in the parking garages from my dataset summed up together. `countCars` is `carAmount` / 1000. So with this v-for we loop over the amount of times we can fit ` countCars` in `carAmount`. In this case it's 13, which means the img will be displayed 13 times because we want to show an image for each 1000 capacity in a parking garage.
 
-## Custom Directives

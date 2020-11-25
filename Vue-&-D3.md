@@ -13,7 +13,7 @@ data() {
       isDataLoaded: false,
     };
   },
-  mounted() {
+  created() {
     this.getData();
   },
   methods: {

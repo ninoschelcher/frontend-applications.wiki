@@ -21,4 +21,20 @@ created() {
 Because we need this data before the component gets mounted it's a nice lifecycle method to put this code in.
 
 ## Mounted
-The lifecycle mounted is called after the DOM has been rendered/mounted. This means you can have access to the DOM elements and manipulate it. I generally used this the most for my D3 chart.
+The lifecycle mounted is called after the DOM has been rendered/mounted. This means you can have access to the DOM elements and manipulate it. I generally used this the most for my D3 chart. As I stated above the data gets pulled in at `created()` and is being passed through the component as a prop. 
+
+```javascript
+  mounted() {
+    const data = this.chartData;
+    this.data = data;
+
+    const countCars = (accumulator, item) => {
+      return accumulator + item.capacity;
+    };
+
+    this.carAmount = data.reduce(countCars, 0);
+    this.bikeAmount = this.carAmount * 6;
+    this.countCars = Math.floor(this.carAmount / 1000);
+    this.countBikes = Math.floor(this.bikeAmount / 1000);
+  },
+```

@@ -38,3 +38,26 @@ The lifecycle mounted is called after the DOM has been rendered/mounted. This me
     this.countBikes = Math.floor(this.bikeAmount / 1000);
   },
 ```
+
+So when this data arrives at the child component we transform it so we can inject it into our HTML.
+
+```vue
+    <div>
+      <div class="info">
+        <img src="../../assets/barcar.svg" />
+        <p>= 1000 car spots</p>
+      </div>
+      <transition name="fade" mode="out-in">
+        <div class="imgwrapper">
+          <img
+            src="../../assets/barcar.svg"
+            v-for="carAmount in countCars"
+            :key="carAmount"
+            id="car"
+          />
+        </div>
+      </transition>
+      <h3 class="amounts">{{ carAmount }} + Car Spots</h3>
+    </div>
+
+```

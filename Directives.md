@@ -44,7 +44,7 @@ data() {
 To always show the first button we have to set show to true. When we set this to false the other set of images and buttons will show.
 
 ### v-model
-v-model is good for two-way binding between a form input and app state.
+v-model is good for two-way binding between a form input and app state. This is a directive I didn't really came across in my application.
 
 ```vue
 div id="two-way-binding">

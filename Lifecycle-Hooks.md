@@ -21,7 +21,7 @@ created() {
 Because we need this data before the component gets mounted it's a nice lifecycle method to put this code in.
 
 ## Mounted
-The lifecycle mounted is called after the DOM has been rendered/mounted. This means you can have access to the DOM elements and manipulate it. I generally used this the most for my D3 chart. As I stated above the data gets pulled in at `created()` and is being passed through the component as a prop. 
+The lifecycle mounted is called after the DOM has been rendered/mounted. This means you can have access to the DOM elements and manipulate it. I generally used this the most for my D3 chart. As I stated above the data gets pulled in at `created()` and is being passed through the component as a prop. The mounted lifecycle hook in the child component looks like this.
 
 ```javascript
   mounted() {
@@ -39,7 +39,7 @@ The lifecycle mounted is called after the DOM has been rendered/mounted. This me
   },
 ```
 
-So when this data arrives at the child component we transform it so we can inject it into our HTML.
+So when the data arrives in the child component we transform it in the mounted lifecycle hook. These values are then injected into the DOM.
 
 ```vue
     <div>
@@ -59,5 +59,4 @@ So when this data arrives at the child component we transform it so we can injec
       </transition>
       <h3 class="amounts">{{ carAmount }} + Car Spots</h3>
     </div>
-
 ```

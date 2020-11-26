@@ -8,6 +8,10 @@ After spending quite some time on figuring out what and how Vue CLI works I noti
 
 ## Building the basics
 
+As I already stated above, making a Figma prototype for myself really helped me with structure and thoughts about what parts I could turn into Components. The thing that was clear to me was that I had 5 of these big slides that I wanted to use. So I thought it would be a good idea to turn these slides into their own Components. Each of these slides also had titles and a cheeky subtitle. 
+
 ## Pull in D3
 
 ## Finishing it off
+
+**Sorry for the lack of images :(** 

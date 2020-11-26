@@ -6,7 +6,7 @@ At one of the slides on my page I have a selfmade bar chart without D3. I though
 
 Just like making the D3 chart, we have to send data with the component as a prop. I basically use the same logic as in that function.
 
-**Comparison.vue***
+**Comparison.vue**
 
 ```Vue
 <section>
@@ -42,6 +42,9 @@ data() {
 When the lifecycle hook created gets triggered, a function triggers that will fetch the data and give 2 variables new values. If these values have been changed, the component will start making the chart.
 
 ## Building the 'chart'
+In the component we start building the chart, we do this by text interpolation. We literally 'inject' the data into the dom which works really nice.
+
+**BarChart.vue**
 
 ```Vue
  <div id="bars">
@@ -60,6 +63,9 @@ When the lifecycle hook created gets triggered, a function triggers that will fe
       </div>
       <h3 class="amounts">{{ carAmount }} + Car Spots</h3>
     </div>
+```
+
+```vue
     <div>
       <div class="info">
         <img src="@/assets/bike.svg" />

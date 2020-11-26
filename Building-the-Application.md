@@ -30,5 +30,6 @@ I already had a pretty nice idea about what to do with this, I had 2 images that
 So with this one I puzzled a lot. Firstly I just put this as an image because I thought it would be impossible to make something like that with D3, at least I didn't know how. After having the chart in my application for about 2 days I realized this would probably be not accepted at the final presentation. I decided to make it with code which I thought would take a long time which it actually didn't + it really helped me to understand more about the possibilities that Vue has in terms of DOM and rendering that with data.
 
 ### What these numbers mean
+The last slide shows what the comparison numbers mean, this is done with 3 images and a small text with explanation. For example it could save x amount of emission per year if a car drives 5000km. The first time I actually hardcoded this until I noticed later that I could just turn this into a component feature where I could just send props with it so it saves styling in the file + not a lot of HTML.
 
 **Sorry for the lack of images :(** 

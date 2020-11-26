@@ -7,4 +7,5 @@
 - [Vue & D3](https://github.com/ninoschelcher/frontend-applications/wiki/Vue-&-D3)
 - [Lifecycle Hooks](https://github.com/ninoschelcher/frontend-applications/wiki/Lifecycle-Hooks)
 - [Vue: Pro's & Con's](https://github.com/ninoschelcher/frontend-applications/wiki/Vue:-Pro's-&-Con's)
+- [Making a chart without D3](https://github.com/ninoschelcher/frontend-applications/wiki/Making-a-cheeky-chart-without-D3)
 - [Reflection & Improvement](https://github.com/ninoschelcher/frontend-applications/wiki/Reflection-&-Improvement)

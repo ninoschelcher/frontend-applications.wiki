@@ -8,9 +8,13 @@ After spending quite some time on figuring out what and how Vue CLI works I noti
 
 ## Building the basics
 
-As I already stated above, making a Figma prototype for myself really helped me with structure and thoughts about what parts I could turn into Components. The thing that was clear to me was that I had 5 of these big slides that I wanted to use. So I thought it would be a good idea to turn these slides into their own Components. Each of these slides also had titles and a cheeky subtitle. These 2 items could be turned into their own components as well. So after that I had the basics of my application 'ready'. There were 5 slides where you could scroll through and they all had their own title + subtitle. Styling got along very nicely as well, not it was time to add more functionalities + the integration of D3 into the project. 
+As I already stated above, making a Figma prototype for myself really helped me with structure and thoughts about what parts I could turn into Components. The thing that was clear to me was that I had 5 of these big slides that I wanted to use. So I thought it would be a good idea to turn these slides into their own Components. Each of these slides also had titles and a cheeky subtitle. These 2 items could be turned into their own components as well. So after that I had the basics of my application 'ready'. 
+
+There were 5 slides where you could scroll through and they all had their own title + subtitle. Styling got along very nicely as well, not it was time to add more functionalities + the integration of D3 into the project. 
 
 ## Pull in D3
+
+At the end of the second week I had already set up a pretty basic application with slides. I started implementing D3 in a really basic way, I got the data from the function that returns the data and then started building the map. This was an okay way for me to do it, but I wanted to send the data as a prop to the component and build the chart within that component. It would be way cleaner to do it that way in terms of code and in understanding how props work. 
 
 ## Finishing it off
 

@@ -105,7 +105,7 @@ export default {
   },
 ```
 
-So, now that we have declared the variables that we want to use its time for the mounted lifecycle to do its job. First we set the data that came in to a new variable. After that I used a reduce to create a function that will count the capacity of the data that came in. 
+So, now that we have declared the variables that we want to use its time for the mounted lifecycle to do its job. First we set the data that came in to a new variable. After that I used a reduce to create a function that will count the capacity of the data that came in. Then the 2 other variables are the reduced values divided by 1000 because we want to show the images based on how many times 1000 fits in the overall capacity of the cars & bikes. We need to use this because that way we can speak to the variables that are within the data object.
 
 ```javascript
   mounted() {

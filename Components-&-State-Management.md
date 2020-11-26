@@ -75,3 +75,13 @@ The component is imported into the file but not 'injected' in the document yet. 
 The final result will be 3 p tags with the data from the array of objects that I made.
 
 ![](https://github.com/ninoschelcher/frontend-applications/blob/main/wiki-media/componentexample.png)
+
+# State 
+Local State is something that occurs in every component, it's called local state because its only visible in that component. That state is kept between the `data()`tag, this tag is usually used for storing information about the current interface that a user is seeing. 
+
+
+
+
+This is generally nice to use for small things that only happen in that component. When you have a bigger application where you data to get passed through to different components you need better state management which you can accomplish with Vuex.
+
+

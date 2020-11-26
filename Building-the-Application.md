@@ -18,6 +18,9 @@ At the end of the second week I had already set up a pretty basic application wi
 
 Luckily Robert gave a really good lecture about how he accomplished to do the thing I wanted to make; sending the data as props to a component. This example really helped me to change up my code a bit to make it more understandable and less 'busy' in the file that builds the chart. After adding a bit of interaction with a chart I was happy with how it looked and worked. I wish I could've done a bit more with D3 but that wasn't that big of a requirement for frontend-applications.
 
+I actually managed to add some extra interaction on my visualization compared to the one I made for front-end data.
+
 ## Finishing it off
+Now that I implemented D3 in Vue which was already a big step for me it was time to make the rest of the data story which didn't require any data or D3. 
 
 **Sorry for the lack of images :(** 

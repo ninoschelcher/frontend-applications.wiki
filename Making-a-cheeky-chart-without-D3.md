@@ -64,7 +64,7 @@ In the component we start building the chart, we do this by text interpolation. 
       <h3 class="amounts">{{ carAmount }} + Car Spots</h3>
     </div>
 ```
-
+These are the 2 bars 
 ```vue
     <div>
       <div class="info">
@@ -83,3 +83,39 @@ In the component we start building the chart, we do this by text interpolation. 
     </div>
   </div>
 ```
+
+```javascript
+<script>
+export default {
+  name: "BarChart",
+  props: ["chartData"],
+  data() {
+    return {
+      carAmount: Number,
+      bikeAmount: Number,
+      countCars: Number,
+      countBikes: Number,
+      data: Array,
+    };
+  },
+```
+
+```javascript
+  mounted() {
+    const data = this.chartData;
+    this.data = data;
+
+    const countCars = (accumulator, item) => {
+      return accumulator + item.capacity;
+    };
+
+    this.carAmount = data.reduce(countCars, 0);
+    this.bikeAmount = this.carAmount * 6;
+    this.countCars = Math.floor(this.carAmount / 1000);
+    this.countBikes = Math.floor(this.bikeAmount / 1000);
+  },
+};
+</script>
+```
+
+## Result

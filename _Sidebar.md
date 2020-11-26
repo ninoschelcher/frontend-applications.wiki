@@ -6,5 +6,5 @@
 - [Events & Conditional Rendering](https://github.com/ninoschelcher/frontend-applications/wiki/Events-&-Conditional-Rendering)
 - [Vue & D3](https://github.com/ninoschelcher/frontend-applications/wiki/Vue-&-D3)
 - [Lifecycle Hooks](https://github.com/ninoschelcher/frontend-applications/wiki/Lifecycle-Hooks)
-- [Upsides of Vue](https://github.com/ninoschelcher/frontend-applications/wiki/Upsides-of-Vue)
+- [Vue: Pro's & Con's](https://github.com/ninoschelcher/frontend-applications/wiki/Vue:-Pro's-&-Con's)
 - [Reflection & Improvement](https://github.com/ninoschelcher/frontend-applications/wiki/Reflection-&-Improvement)

@@ -18,7 +18,7 @@ Just like making the D3 chart, we have to send data with the component as a prop
     <BarChart v-if="isDataLoaded" :chartData="chartData" />
   </section>
 ```
-In the template we have a component that will only show if the data arrived and was send to the component. We use a function for that which will fetch the data.
+In the template we have a component that will only show if the data arrived and was send to the component. We use a function for that which will fetch the data. That function is explained under the code under this text.
 
 ```javascript
 data() {
@@ -39,7 +39,7 @@ data() {
   },
 ```
 
-When the lifecycle hook created gets triggered, a function triggers that will fetch the data and give 2 variables new values. If these values have been changed, the component will start making the chart.
+When the lifecycle hook created gets triggered, a function triggers that will fetch the data and give 2 variables new values. If these values have been changed, the component will start making the chart. We have to make a method to fetch the data because its async and will still need an await. Otherwise it would just be a pending promise.
 
 ## Building the 'chart'
 In the component we start building the chart, we do this by text interpolation. We literally 'inject' the data into the dom which works really nice.
@@ -64,7 +64,9 @@ In the component we start building the chart, we do this by text interpolation. 
       <h3 class="amounts">{{ carAmount }} + Car Spots</h3>
     </div>
 ```
-These are the 2 bars 
+
+These are the 2 bars that will be filled with data. They are split into 3 parts. Some sort of legend that will show for how many items one image stands for. In this case represents one image 1000 cars. The magic then happens within the `imgwrapper` It will render images based on how many times a certain values can fit in the other one. In this case it will render 13 images, these variables will be explained later.
+
 ```vue
     <div>
       <div class="info">
@@ -83,6 +85,7 @@ These are the 2 bars
     </div>
   </div>
 ```
+This HTML is basically the same as the other one I explained, we just use different variables to base the amount of images on.
 
 ```javascript
 <script>

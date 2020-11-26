@@ -14,7 +14,7 @@ There were 5 slides where you could scroll through and they all had their own ti
 
 ## Pull in D3
 
-At the end of the second week I had already set up a pretty basic application with slides. I started implementing D3 in a really basic way, I got the data from the function that returns the data and then started building the map. This was an okay way for me to do it, but I wanted to send the data as a prop to the component and build the chart within that component. It would be way cleaner to do it that way in terms of code and in understanding how props work. 
+At the end of the first week I had already set up a pretty basic application with slides. I started implementing D3 in a really basic way, I got the data from the function that returns the data and then started building the map. This was an okay way for me to do it, but I wanted to send the data as a prop to the component and build the chart within that component. It would be way cleaner to do it that way in terms of code and in understanding how props work. 
 
 Luckily Robert gave a really good lecture about how he accomplished to do the thing I wanted to make; sending the data as props to a component. This example really helped me to change up my code a bit to make it more understandable and less 'busy' in the file that builds the chart. After adding a bit of interaction with a chart I was happy with how it looked and worked. I wish I could've done a bit more with D3 but that wasn't that big of a requirement for frontend-applications.
 

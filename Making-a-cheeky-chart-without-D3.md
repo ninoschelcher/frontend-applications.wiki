@@ -87,6 +87,8 @@ These are the 2 bars that will be filled with data. They are split into 3 parts.
 ```
 This HTML is basically the same as the other one I explained, we just use different variables to base the amount of images on.
 
+For the logic we obviously have the props that we want to use in our bar chart. We also declare a few variables that we want to use for our DOM elements since we want to base these on actual data. At 'registration' these variables are all empty because we will add values to them later.
+
 ```javascript
 <script>
 export default {
@@ -102,6 +104,8 @@ export default {
     };
   },
 ```
+
+So, now that we have declared the variables that we want to use its time for the mounted lifecycle to do its job. First we set the data that came in to a new variable. After that I used a reduce to create a function that will count the capacity of the data that came in. 
 
 ```javascript
   mounted() {
@@ -120,5 +124,9 @@ export default {
 };
 </script>
 ```
+This actually works really nice, when I change the variable in cleaning up data to another area code it will update the chart with new values of that city.
 
 ## Result
+Im really happy with the final result of the bar chart because its exactly like how the image looked that I made in the first case. It would probably be better to do this in D3.
+
+![barchart](https://github.com/ninoschelcher/frontend-applications/blob/main/wiki-media/barchart.png)

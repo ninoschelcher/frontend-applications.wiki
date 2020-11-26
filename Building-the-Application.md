@@ -21,6 +21,14 @@ Luckily Robert gave a really good lecture about how he accomplished to do the th
 I actually managed to add some extra interaction on my visualization compared to the one I made for front-end data.
 
 ## Finishing it off
-Now that I implemented D3 in Vue which was already a big step for me it was time to make the rest of the data story which didn't require any data or D3. 
+Now that I implemented D3 in Vue which was already a big step for me it was time to make the rest of the data story which didn't require any data or D3. I had 3 slides left that had to be filled with: Compare vehicles to a parking spot, Visualization about bikes vs cars & what these numbers mean. 
+
+### Comparing vehicles to parking spot
+I already had a pretty nice idea about what to do with this, I had 2 images that I wanted to transition based on button interaction. Luckily there was a thing as conditional rendering that I could influence by button clicks. With transition groups that were available in Vue I could make nice transitions between the images.
+
+### Bar chart about bikes & cars
+So with this one I puzzled a lot. Firstly I just put this as an image because I thought it would be impossible to make something like that with D3, at least I didn't know how. After having the chart in my application for about 2 days I realized this would probably be not accepted at the final presentation. I decided to make it with code which I thought would take a long time which it actually didn't + it really helped me to understand more about the possibilities that Vue has in terms of DOM and rendering that with data.
+
+### What these numbers mean
 
 **Sorry for the lack of images :(** 

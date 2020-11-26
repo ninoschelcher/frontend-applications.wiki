@@ -77,10 +77,30 @@ The final result will be 3 p tags with the data from the array of objects that I
 ![](https://github.com/ninoschelcher/frontend-applications/blob/main/wiki-media/componentexample.png)
 
 # State 
-Local State is something that occurs in every component, it's called local state because its only visible in that component. That state is kept between the `data()`tag, this tag is usually used for storing information about the current interface that a user is seeing. 
+Local State is something that occurs in every component, it's called local state because its only visible in that component. That state is kept between the `data()`tag, this tag is usually used for storing information about the current interface that a user is seeing. In one of my own components I've used local state to show different 'states' based on the interaction from a user.
 
+```vue
+   <div>
+      <transition name="fade" mode="out-in">
+        <img key="1" id="first" v-if="show" src="../assets/spot1.svg" />
+        <img key="2" v-else src="../assets/spot2.svg" />
+      </transition>
+    </div>
 
+    <button v-if="show" v-on:click="show = !show">Show comparison</button>
+    <button v-else v-on:click="show = !show">Show single spot</button>
 
+```
+At the bottom we have a button that will show if `show = true` When we click the button, show will be set to false. Because we also have a conditional directive on our images and button it will now show the other button and image because they show if `show = false`. This probably could've been done in a nice function to switch between the two but this was easier for me to understand and implement.
+
+```javascript
+data() {
+    return {
+      show: true,
+    };
+  },
+```
+To always show the first button we have to set show to true. When we set this to false the other set of images and buttons will show.
 
 This is generally nice to use for small things that only happen in that component. When you have a bigger application where you data to get passed through to different components you need better state management which you can accomplish with Vuex.
 

@@ -5,6 +5,7 @@ At one of the slides on my page I have a selfmade bar chart without D3. I though
 ## Getting the Data
 
 Just like making the D3 chart, we have to send data with the component as a prop. I basically use the same logic as in that function.
+
 **Comparison.vue***
 
 ```Vue
@@ -36,8 +37,43 @@ data() {
       this.isDataLoaded = true;
     },
   },
-
-When the lifecycle hook created gets triggered, a function triggers that will fetch the data and give 2 variables new values. If these values have been changed, the component will start making the chart.
 ```
 
+When the lifecycle hook created gets triggered, a function triggers that will fetch the data and give 2 variables new values. If these values have been changed, the component will start making the chart.
+
 ## Building the 'chart'
+
+```Vue
+ <div id="bars">
+    <div>
+      <div class="info">
+        <img src="@/assets/barcar.svg" />
+        <p>= 1000 car spots</p>
+      </div>
+      <div class="imgwrapper">
+        <img
+          src="@/assets/barcar.svg"
+          v-for="carAmount in countCars"
+          :key="carAmount"
+          id="car"
+        />
+      </div>
+      <h3 class="amounts">{{ carAmount }} + Car Spots</h3>
+    </div>
+    <div>
+      <div class="info">
+        <img src="@/assets/bike.svg" />
+        <p>= 1000 bike spots</p>
+      </div>
+      <div class="imgwrapper">
+        <img
+          src="@/assets/bike.svg"
+          v-for="bikeAmount in countBikes"
+          :key="bikeAmount"
+          id="bike"
+        />
+      </div>
+      <h3 class="amounts">{{ bikeAmount }} + Potential Bike Spots</h3>
+    </div>
+  </div>
+```

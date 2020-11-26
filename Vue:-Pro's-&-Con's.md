@@ -1,6 +1,8 @@
-# Vue Upsides
+# Vue Pro's & Con's
 
-This has actually been the first time I worked with a framework by myself. There have been a few things I have noticed that were good and also not so good. 
+This has actually been the first time I worked with a framework by myself. There have been a few things I have noticed that were good and also not so good. It's not that easy to point out what makes it better compared to other frameworks since I never really used the others.
+
+## Pro's
 
 ### Code Structure in Components
 A thing I like about Vue is that everything for a component is in 1 file. With the tags `template, script, style` these gave me a lot of structure in every file. For beginners like me it's really nice to have this structure and always have an established place to put your code in. If I had more freedom I wouldn't be able to easily know where I had to place certain code. 
@@ -10,3 +12,9 @@ The docs in Vue were pretty clear, you easily see the different concepts and syn
 
 ### Vue CLI
 Vue CLI was really nice to instantly setup your project and have everything included. All the frameworks probably have this (React, Svelte) but it was still a really nice thing for met to have.
+
+## Con's 
+
+### Devtools
+I feel like Vue isn't that good with error handling when something goes wrong. They have a extension used for 'debugging' Vue but that extension doesn't work for some reason and it seems I was not the only one. React shows for example what the error is and how you can fix it.
+

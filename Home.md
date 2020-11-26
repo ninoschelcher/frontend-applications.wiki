@@ -1,6 +1,6 @@
 # Frontend Applications
 - [Introduction to Vue & Frameworks](https://github.com/ninoschelcher/frontend-applications/wiki/Introduction-to-Vue-&-Frameworks)
-- [Project Setup](https://github.com/ninoschelcher/frontend-applications/wiki/Project-Setup)
+- [Building the Application](https://github.com/ninoschelcher/frontend-applications/wiki/Building-the-Application)
 - [Directives](https://github.com/ninoschelcher/frontend-applications/wiki/Directives)
 - [Components & State Management](https://github.com/ninoschelcher/frontend-applications/wiki/Components-&-State-Management)
 - [Events & Conditional Rendering](https://github.com/ninoschelcher/frontend-applications/wiki/Events-&-Conditional-Rendering)
